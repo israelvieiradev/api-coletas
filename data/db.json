@@ -1,0 +1,169 @@
+{
+  "usuarios": [
+    {
+      "id": "u1755835954399",
+      "nome": "EcoPontoDev",
+      "sexo": "Masculino",
+      "cpf": "12345909078",
+      "nascimento": "2025-08-21",
+      "email": "parceiro@email.com",
+      "senha": "123456"
+    },
+    {
+      "id": "u1755836035690",
+      "nome": "EcoPontoDev",
+      "sexo": "Masculino",
+      "cpf": "1234590907",
+      "nascimento": "2025-08-21",
+      "email": "parceiro@email.com",
+      "senha": "123456"
+    },
+    {
+      "id": "u1755836190688",
+      "nome": "EcoPontoDev",
+      "sexo": "Masculino",
+      "cpf": "123123213",
+      "nascimento": "2025-08-22",
+      "email": "parceiro@email.com",
+      "senha": "123456"
+    },
+    {
+      "id": "u1755836290373",
+      "nome": "EcoPontoDev",
+      "sexo": "Masculino",
+      "cpf": "12312321",
+      "nascimento": "2025-08-22",
+      "email": "parceiro@email.com",
+      "senha": "123456"
+    },
+    {
+      "id": "u1755836300597",
+      "nome": "EcoPontoDev",
+      "sexo": "Masculino",
+      "cpf": "12345678910",
+      "nascimento": "2025-08-22",
+      "email": "parceiro@email.com",
+      "senha": "123456"
+    },
+    {
+      "id": "u1755836465650",
+      "nome": "EcoPontoDev",
+      "sexo": "Outro",
+      "cpf": "10083366590",
+      "nascimento": "2025-08-22",
+      "email": "EcoPonto@mail.com",
+      "senha": "123456"
+    },
+    {
+      "id": "u1755836581874",
+      "nome": "EcoPontoDev",
+      "sexo": "Outro",
+      "cpf": "321873817238",
+      "nascimento": "2025-08-22",
+      "email": "EcoPonto@mail.com",
+      "senha": "123456"
+    },
+    {
+      "id": "u1755836664361",
+      "nome": "EcoPontoDev",
+      "sexo": "Masculino",
+      "cpf": "10039402910",
+      "nascimento": "2025-08-22",
+      "email": "EcoPonto@mail.com",
+      "senha": "123456"
+    },
+    {
+      "id": "u1755840191334",
+      "nome": "dsfafd",
+      "sexo": "Outro",
+      "cpf": "12345678911",
+      "nascimento": "2025-08-22",
+      "email": "gfsgdf@gmail",
+      "senha": "123456"
+    },
+    {
+      "id": "u1755999887344",
+      "nome": "JoazinhoDosLocais",
+      "sexo": "Masculino",
+      "cpf": "10039402919",
+      "nascimento": "2025-08-14",
+      "email": "joaozinho.local@email.com",
+      "senha": "12345"
+    },
+    {
+      "id": "u1756002602565",
+      "nome": "skdjanfksjd",
+      "sexo": "Masculino",
+      "cpf": "10039402916",
+      "nascimento": "2025-08-13",
+      "email": "gfsgdf@gmail.com",
+      "senha": "1234"
+    },
+    {
+      "id": "u1756009213899",
+      "nome": "marria joaquna",
+      "sexo": "Feminino",
+      "cpf": "10039402922",
+      "nascimento": "2018-03-23",
+      "email": "mariaEco@mail.com",
+      "senha": "remix555"
+    },
+    {
+      "id": "u1785369971148",
+      "nome": "Pragma",
+      "sexo": "Masculino",
+      "cpf": "100.833.655-33",
+      "nascimento": "2002-02-28",
+      "email": "isra.viei255@gmail.com",
+      "senha": "remix555"
+    }
+  ],
+  "coletas": [
+    {
+      "id": "78738dbc-8213-4bed-b2ba-31029cfdead0",
+      "nome": "Parceiro365",
+      "descricao": "fsdfsdfasf",
+      "endereco": {
+        "cep": "89210-086",
+        "logradouro": "Rua Florianópolis",
+        "bairro": "Itaum",
+        "localidade": "Joinville",
+        "uf": "SC"
+      },
+      "coordenadas": {
+        "latitude": -26.294714,
+        "longitude": -48.838841
+      },
+      "residuos": [
+        "Vidro",
+        "Papel",
+        "Plástico"
+      ],
+      "usuarioId": "u1755999887344"
+    },
+    {
+      "id": "c650c981-e460-4118-b8d2-956a54a6b317",
+      "nome": "Parceiro365",
+      "descricao": "sdfdasfsa",
+      "endereco": {
+        "cep": "58188-970",
+        "logradouro": "Rua Getúlio Vargas",
+        "bairro": "Centro",
+        "localidade": "Baraúna",
+        "uf": "PB"
+      },
+      "coordenadas": {
+        "latitude": -7.128087,
+        "longitude": -34.837645
+      },
+      "residuos": [
+        "Vidro",
+        "Papel",
+        "Plástico",
+        "Metal",
+        "Orgânico"
+      ],
+      "usuarioId": "u1756009213899"
+    }
+  ]
+}
